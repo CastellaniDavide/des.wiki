@@ -3,11 +3,11 @@
 ```
 ../repo
 ├── Makefile
-├── bin # source code
+├── bin
 │   ├── des.c
 │   └── lib
 │       ├── base64.h
-│       ├── bin # source codeary.h
+│       ├── binary.h
 │       ├── des.h
 │       ├── input.h
 │       ├── key.h
@@ -30,4 +30,3 @@
 
 5 directories, 20 files
 ```
-Total lines: 0
