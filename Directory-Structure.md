@@ -11,7 +11,8 @@
 │       ├── des.h
 │       ├── input.h
 │       ├── key.h
-│       └── logo.h
+│       ├── logo.h
+│       └── stopwatch.h
 ├── debian # debian control code
 │   ├── changelog
 │   ├── compat
@@ -28,5 +29,5 @@
     ├── LICENSE
     └── README.md
 
-5 directories, 20 files
+5 directories, 21 files
 ```
